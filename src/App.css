@@ -1,0 +1,50 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid #000;
+  padding: 10px 20px;
+  background: white;
+}
+
+/* Container */
+.container {
+  padding: 20px;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+/* Inputs */
+input {
+  padding: 8px;
+  border: 1px solid #000;
+  width: 250px;
+}
+
+/* Button */
+button {
+  padding: 8px 15px;
+  border: 1px solid #000;
+  background: white;
+  cursor: pointer;
+}
+
+/* Card */
+.card {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #000;
+  padding: 10px;
+  margin: 10px 0;
+  background: white;
+}
